@@ -40,11 +40,11 @@
     "url": "git+https://github.com/kozhevnikovai/local-ai.git"
   },
   "peerDependencies": {
-    "node-llama-cpp": "^3.22.3"
+    "node-llama-cpp": "^3.22.4"
   },
   "devDependencies": {
     "@types/node": "^26.6.6",
-    "node-llama-cpp": "^3.22.3",
+    "node-llama-cpp": "^3.22.4",
     "typescript": "^7.0.2",
     "vitest": "^5.1.0"
   }
